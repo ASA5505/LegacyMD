@@ -1,0 +1,9 @@
+Google Material Symbols Rounded, Apache-2.0.
+Source: https://github.com/google/material-design-icons/tree/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7
+Static SVG symbols rasterized into 96px PNG files for iOS 8.
+
+ios18 and ios27 contain light IconBundles and ios27-mask.png contains the icon mask from Solid Glass 18 and 27
+by iVintageLover, release v27.1. Source and credits:
+https://github.com/iVintageLover/Solid-Glass/releases/tag/v27.1
+Original artwork and trademarks belong to their respective owners.
+These assets are separate from the Apache-licensed Material Symbols.

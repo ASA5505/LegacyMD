@@ -1,0 +1,27 @@
+LegacyMD — GPL-3.0-only. See LICENSE.
+
+Shared palette resources and palette lookup adapted from MaterialYou by makr,
+https://github.com/MakrSas/MaterialYou/tree/5dd519c1d258abd1ce831fd4c0d6827404bda063
+(Apache-2.0), via LegacyQS. See resources/LICENSE-MaterialYou and NOTICE-MaterialYou.
+
+Vector renderer, status battery drawing, battery glyphs and selected icons adapted from LineageQS by makr,
+https://github.com/MakrSas/LineageQS/tree/4c1c428634a06cb71343b4d9f73ef3c75904548a
+(Apache-2.0), via LegacyQS. See resources/LICENSE-LineageQS and NOTICE-LineageQS.
+
+LegacyQS Sans fonts are static adaptations of Roboto Flex (SIL OFL 1.1).
+See resources/fonts/RobotoFlex-OFL.txt.
+
+LegacyMD Rounded is a static adaptation of Google Sans Flex from the LineageQS resources,
+with ROND=100 and weights 400 and 600. See resources/fonts/GoogleSansFlex-OFL.txt.
+
+Home symbols from Google Material Symbols Rounded (Apache-2.0). See resources/home/NOTICE and LICENSE.
+
+LineageOS 19.1 adaptive launcher artwork, Apache-2.0. See resources/home/lineage/NOTICE and LICENSE; original vector sources in home/iconpack/source.
+
+Google product icons: see resources/home/google/NOTICE.
+
+Lock screen lock and arrow_forward: Google Material Symbols Rounded (Apache-2.0),
+https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsrounded/ (fill1, 48px SVG to 72px PNG).
+See resources/home/LICENSE.
+
+Solid Glass 18 and 27 app artwork by iVintageLover. See resources/home/NOTICE.

@@ -1,0 +1,117 @@
+[project]
+name = "LegacyMD"
+archs = ["armv7", "arm64"]
+min_ios = "8.0"
+sdk = "8.1"
+scheme = "rootful"
+arc = true
+cflags = ["-Iinclude", "-I${MEOW_HEADERS}", "-F${MEOW_VENDOR_LIB}"]
+ldflags = ["-F${MEOW_VENDOR_LIB}"]
+frameworks = ["Foundation", "UIKit", "QuartzCore", "CoreGraphics", "CoreText"]
+
+[[project.tree]]
+from = "resources"
+to = "Library/Application Support/LegacyMD"
+[[project.tree]]
+from = "include"
+to = "usr/include/LegacyMD"
+[[project.file]]
+from = "LICENSE"
+to = "Library/Application Support/LegacyMD/LICENSE"
+[[project.file]]
+from = "NOTICE"
+to = "Library/Application Support/LegacyMD/NOTICE"
+[[project.file]]
+from = "packaging/legacymdctl"
+to = "usr/bin/legacymdctl"
+mode = "755"
+[[project.file]]
+from = "prefs/entry.plist"
+to = "Library/PreferenceLoader/Preferences/LegacyMD.plist"
+
+[product.LegacyMD]
+kind = "library"
+src = ["core/*.m", "modules/qs/shared/LSOptions.m"]
+
+[product.LegacyMDBootstrap]
+kind = "tweak"
+src = ["src/*.m"]
+filter_bundles = ["com.apple.springboard"]
+needs = ["LegacyMD"]
+ldflags = ["build/${slice}/libLegacyMD.dylib"]
+
+[product.RecentsCore]
+kind = "rust"
+crate_dir = "modules/rs/rust"
+
+[product.LegacyMDQS]
+kind = "tweak"
+src = ["modules/qs/src/*.m", "modules/qs/src/*.x", "modules/qs/shared/LSMonet.m"]
+filter_bundles = ["com.apple.springboard"]
+needs = ["LegacyMD"]
+ldflags = ["build/${slice}/libLegacyMD.dylib"]
+
+[product.LegacyMDRecents]
+kind = "tweak"
+src = ["modules/rs/src/*.m", "modules/rs/src/*.x"]
+uses = ["RecentsCore"]
+filter_bundles = ["com.apple.springboard"]
+needs = ["LegacyMD"]
+ldflags = ["build/${slice}/libLegacyMD.dylib"]
+
+[product.LegacyMDHome]
+kind = "tweak"
+src = ["home/*.m", "home/*.x"]
+filter_bundles = ["com.apple.springboard"]
+needs = ["LegacyMD"]
+ldflags = ["build/${slice}/libLegacyMD.dylib"]
+
+[product.LegacyMDLock]
+kind = "tweak"
+src = ["lock/*.x"]
+filter_bundles = ["com.apple.springboard"]
+needs = ["LegacyMD"]
+ldflags = ["build/${slice}/libLegacyMD.dylib"]
+
+[product.LegacyMDVolume]
+kind = "tweak"
+src = ["volume/*.x"]
+filter_bundles = ["com.apple.springboard"]
+needs = ["LegacyMD"]
+ldflags = ["build/${slice}/libLegacyMD.dylib"]
+
+[product.LegacyMDStatus]
+kind = "tweak"
+src = ["status/*.x", "status/*.m"]
+filter_bundles = ["com.apple.UIKit"]
+needs = ["LegacyMD"]
+ldflags = ["build/${slice}/libLegacyMD.dylib"]
+
+[product.LegacyMDSettings]
+kind = "tweak"
+src = ["settings/*.x", "settings/*.m"]
+filter_bundles = ["com.apple.UIKit"]
+needs = ["LegacyMD"]
+ldflags = ["build/${slice}/libLegacyMD.dylib"]
+
+[product.LegacyMDPrefs]
+kind = "bundle"
+src = ["prefs/*.m"]
+install = "Library/PreferenceBundles"
+info_plist = "prefs/Info.plist"
+resources = "prefs/Resources"
+needs = ["LegacyMD"]
+frameworks = ["Preferences"]
+ldflags = ["-F${SDK}/System/Library/PrivateFrameworks", "build/${slice}/libLegacyMD.dylib"]
+
+[package]
+id = "org.sasa.legacymd"
+name = "LegacyMD"
+version = "0.9.9"
+description = "Shared Material design system for iOS 8.4.1"
+maintainer = "sasa"
+author = "sasa"
+section = "Tweaks"
+depends = "firmware (= 8.4.1), mobilesubstrate, preferenceloader"
+fields = { Conflicts = "org.sasa.legacyqs, org.sasa.legacyrs, org.legacyshade.tweak, org.legacyqs.tweak", Replaces = "org.sasa.legacyqs, org.sasa.legacyrs, org.legacyshade.tweak, org.legacyqs.tweak" }
+scripts = { postinst = "packaging/postinst" }

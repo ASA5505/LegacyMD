@@ -1,0 +1,150 @@
+{
+  "dialer": [
+    "https://play.google.com/store/apps/details?id=com.google.android.dialer&hl=en_US",
+    "https://play-lh.googleusercontent.com/Q8H3qzqdVjWtyUGYAK6DoDJBYbtSmfmnIPfB5mRKRq01aWiIVRIxvlgDx6mbvkzanEczMTWL_7Ak0sLwe5GCEA=w192-h192-rw"
+  ],
+  "messages": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.messaging&hl=en_US",
+    "https://play-lh.googleusercontent.com/Ndfiaudmk4fiveYNm5Gsnso8gFcvLeskQUdwgh9yNnOghIH0LN-Hth_yAMsY2TxN1u9jleiOX6Y81Wh5Vy5M=w192-h192-rw"
+  ],
+  "contacts": [
+    "https://play.google.com/store/apps/details?id=com.google.android.contacts&hl=en_US",
+    "https://play-lh.googleusercontent.com/Ojx9mA-MvK6RMsiLR9RqNuXldBBlFLGCBakylruyouG9L4GDadjgO4-T9CpbHpo4N7Y7YshMkcgdtPH48YFgSw=w192-h192-rw"
+  ],
+  "photos": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.photos&hl=en_US",
+    "https://play-lh.googleusercontent.com/kErBTF4VcGwhtKbCr80Bs2R1lNZiYkHbKcf1i3ZF6dg_5LqDAlCI4wU-nzwvo7PAbxeBXM_tv1hc11gr4aIIW-Q=w192-h192-rw"
+  ],
+  "maps": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.maps&hl=en_US",
+    "https://play-lh.googleusercontent.com/B8pdO_2K5nBsF0g1h6dKwV_jQFLP-XombGDEQGtJT-mw1EUKCKJpa9lBGCF4rP_MwCsozSXyvI3z19g9R3J4=w192-h192-rw"
+  ],
+  "chrome": [
+    "https://play.google.com/store/apps/details?id=com.android.chrome&hl=en_US",
+    "https://play-lh.googleusercontent.com/gbkzfC3R1fXcGR4Uag1uRSN_123Tpo_KxhVZFLFCatmthFuO1bzPczUomFtxI42YYEQMJeAaZuIFVrTF58gZYg=w192-h192-rw"
+  ],
+  "camera": [
+    "https://play.google.com/store/apps/details?id=com.google.android.GoogleCamera&hl=en_US",
+    "https://play-lh.googleusercontent.com/boOY2KNmAAJVT_Rmiu-mg85qCyORmXDAng1pPZuAOnOpqqvBM3lBsVvpWOvrk0zjmkSUn9kpRutkcmSkv61E=w192-h192-rw"
+  ],
+  "gmail": [
+    "https://play.google.com/store/apps/details?id=com.google.android.gm&hl=en_US",
+    "https://play-lh.googleusercontent.com/c6KD_8-GvnGRJA4lRQ4y5YnUa3-LOeYAS7ubw1jWyB9bmr6Kj6zzRvh2A5WBB-Vd3e6zhElmhDv07fCJx2Fc=w192-h192-rw"
+  ],
+  "calendar": [
+    "https://play.google.com/store/apps/details?id=com.google.android.calendar&hl=en_US",
+    "https://play-lh.googleusercontent.com/vEoqLbT_QkYcEaawWBRc22N6i98OUtOUpM1LmKdVs_xx7lCsUyFfV0ZiqoUXjMijUteiBhhN4K5MpoF96FRNOg=w192-h192-rw"
+  ],
+  "clock": [
+    "https://play.google.com/store/apps/details?id=com.google.android.deskclock&hl=en_US",
+    "https://play-lh.googleusercontent.com/EuxRXLT112vxErcVv9RH7qlZcO4nhnQ0gDMbnCWTgUTzCT0ahKah1HR6B3Xc2VYSD3wCG-bDmlJXwDWVn3in=w192-h192-rw"
+  ],
+  "keep": [
+    "https://play.google.com/store/apps/details?id=com.google.android.keep&hl=en_US",
+    "https://play-lh.googleusercontent.com/0AM0MfDO-MWUAKwg8vpbftm7GqvEW1JfLGHCgwsgIemF6hMW61XOVnnNDHCGeRMiYZtVaxV2M-AYoP_zMoJt6w=w192-h192-rw"
+  ],
+  "tasks": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.tasks&hl=en_US",
+    "https://play-lh.googleusercontent.com/CHgl9nsIJn7g-QeUk-08KGHk0baiEsK3buBTVnOpatdFfF5HFzgbiGliR1lt8jRv29sYJQ0HQlDmlz544oMdDQ=w192-h192-rw"
+  ],
+  "drive": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.docs&hl=en_US",
+    "https://play-lh.googleusercontent.com/chc-Fx3Qi3BisTZw1aOteYK_XkMHUiXKRbX2Hc8shyFI8pYt7DcyUPzVwLGJKIeKCKDD6nFVhEtUrIaEyzcnmA=w192-h192-rw"
+  ],
+  "youtube": [
+    "https://play.google.com/store/apps/details?id=com.google.android.youtube&hl=en_US",
+    "https://play-lh.googleusercontent.com/QNmuZQc9I6Zbe3mWnSr0hycnENqGFCI5p3yE29Hkxtf22T0IWS6zTrpxULLyyjWpB7ONAXDsDQXnXcVWokl3eg=w192-h192-rw"
+  ],
+  "youtube_music": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.music&hl=en_US",
+    "https://play-lh.googleusercontent.com/MyptZXmcCyF59phIWPsNCfHq6zSO_ojEdw_4rMYYWPOGdikSjqeOXcoszBZ053VYpINe5K7ZR9KV1nkFWgxdOw=w192-h192-rw"
+  ],
+  "files": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files&hl=en_US",
+    "https://play-lh.googleusercontent.com/cjyFg0ABFwOFdLf1GsCGRvOoAANqCnIsFCgwGe8g-FPVaQ5STxoqZAKQOph44Hlx-gO0GMx8AZC9AY1VUBiO=w192-h192-rw"
+  ],
+  "google_tv": [
+    "https://play.google.com/store/apps/details?id=com.google.android.videos&hl=en_US",
+    "https://play-lh.googleusercontent.com/jd7E0ieztfPRN6GGZOv0626RJC5CzrrGJTSfrruPyIbagSy6yVDeAJIpcvBoQSyiTeZHP-c2yOOjjL9zSQ_yOw=w192-h192-rw"
+  ],
+  "play_games": [
+    "https://play.google.com/store/apps/details?id=com.google.android.play.games&hl=en_US",
+    "https://play-lh.googleusercontent.com/3YayGH2tGgjk5NcwpJh0vB16C_bEX9GJ5EmUWI4kuEMd8b3Nh3zAgUtxL7rRHmyeEFSvnd6Af0lCyqICjZah7w=w192-h192-rw"
+  ],
+  "play_books": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.books&hl=en_US",
+    "https://play-lh.googleusercontent.com/KQKRmi5uic0yjSl7rfXKRyDunmQP1d7kqsswnKM4QPkq8OtQtAYAqb7nKsLyQKq7QXD01s4EVpxfDK7G9gyzZQ=w192-h192-rw"
+  ],
+  "calculator": [
+    "https://play.google.com/store/apps/details?id=com.google.android.calculator&hl=en_US",
+    "https://play-lh.googleusercontent.com/VBPoo5bxW4MYDd6pZLZ6W8XqyvubpatbvF55sYJaIzDqyMg2GK_tg3Nopo2rHAXc8NJMKPyL7RI8zoP_J6r8tmY=w192-h192-rw"
+  ],
+  "wallet": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.walletnfcrel&hl=en_US",
+    "https://play-lh.googleusercontent.com/zd5pb7c2r_TXGBPSQyNN_Kq_WzsjhEqX8sdyl0CkEAjshnbscd71SmLPh1L_xVCcckP2LOC2ZpB1n23Q8NuRvA=w192-h192-rw"
+  ],
+  "meet": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.tachyon&hl=en_US",
+    "https://play-lh.googleusercontent.com/G7KKIhzS9ZKa5iCVAkt1P8vXvVWPbaV9JjkMsgb4BcEjqov0TysngtuJ4jE17DYhi4wblu4UXJDWjr7SYgnZ6A=w192-h192-rw"
+  ],
+  "weather": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.weather&hl=en_US",
+    "https://play-lh.googleusercontent.com/GofPlba0pw2dK3-Ikm5ROeXwK3MnC8CelJRt_azT_75uQ8-9dvoDAS2zLrtdk_Z_D2jyZ8hXIfzVj1Rnhnioo2Y=w192-h192-rw"
+  ],
+  "find": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.adm&hl=en_US",
+    "https://play-lh.googleusercontent.com/i0_6dO_MWC1nkjIMdh3uPXrhbkxfAr5H5Nb7YIynV0W8kGhX2BWb0hH2gm-2Fp21CeEx6ZonAnwlkPDYOIyEAVs=w192-h192-rw"
+  ],
+  "google": [
+    "https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox&hl=en_US",
+    "https://play-lh.googleusercontent.com/xqk8hd6dMyffxE6iQa59cUt75EA-0YDvjnJlxH4z8W63-e5KwaWXbrNob6Q-OoH5SSDa78Y0I0YA3BB0zDVnB8w=w192-h192-rw"
+  ],
+  "docs": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.docs&hl=en_US",
+    "https://play-lh.googleusercontent.com/fzQ8TFqWZQ34NVL5veaXOFtymoGSVqI5YisBw3sgl6mc0AMKAGgKw5st2YMiSzTanSWbCDrmLipI7bD_epry=w192-h192-rw"
+  ],
+  "sheets": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.sheets&hl=en_US",
+    "https://play-lh.googleusercontent.com/NjfIWrzr4KXjVVUpihoWNJ1ZFfDBqjr3l4lsrbXG9fcYNJlpiH4wCxFXrQsgqMt7fXgKCmk33mvI2arRyzo5hGY=w192-h192-rw"
+  ],
+  "slides": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.slides&hl=en_US",
+    "https://play-lh.googleusercontent.com/xqxFEBjrkpXc_RtE9sPfOEftQmPS0KhFg3IHWyaYVS243dIEbQArz1xOhPgfF_s1NCHpVNBPeb5ykWU_LqyUDw=w192-h192-rw"
+  ],
+  "translate": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.translate&hl=en_US",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbY-92CbLrhxj4tazUcouHe-cxYDDUEjb5fLD41wA-Bl5c8AsP03MSra1tvMRKjknrnwkRODRYwyHFTH48D7XxdLQzRS9UI=w192-h192-rw"
+  ],
+  "recorder": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.recorder&hl=en_US",
+    "https://play-lh.googleusercontent.com/Ek8WD_0JmEqezNGbwzw1AdtsJomBhgE9qFwmsvMBZSoWygtPIU12YuOtJXWuUg5y4C1aKFH7xxUdppTQsKj8sw=w192-h192-rw"
+  ],
+  "fit": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.fitness&hl=en_US",
+    "https://play-lh.googleusercontent.com/JX8RAoUFybCYzCLp5bNhqeXCmhqqzXf4sX81-XsokkOJXqZyw5N83wpzrtHlILhFBkFmuhhM51z9wSLXQrEa=w192-h192-rw"
+  ],
+  "gemini": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.bard&hl=en_US",
+    "https://play-lh.googleusercontent.com/C64IqPWyFoCZzXVxXVl0Y6mliiNlG_sZJsqul-SBvk9ZL0wJHlU0Eho2wvsBHhho0FT5XQtH55RVGerIwXF_MA=w192-h192-rw"
+  ],
+  "gboard": [
+    "https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin&hl=en_US",
+    "https://play-lh.googleusercontent.com/J4vZ82VsZjnsRsI6ckQFXlO36_52QJerqG5-HfLgHffS34I4EfoAFfNdbf6s4wBAsUEf8DOJVEDEHh5tzWbrnA=w192-h192-rw"
+  ],
+  "home": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.chromecast.app&hl=en_US",
+    "https://play-lh.googleusercontent.com/Y35Iso7Wf1by9qyzQ0971DtYaQooYt1k5cdDCuDu_pEP-1arRaIjpeUR9lOIoiK6hqgR6eklcWucoZbbZc1PlEA=w192-h192-rw"
+  ],
+  "finance": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.finance&hl=en_US",
+    "https://play-lh.googleusercontent.com/DbcRfwWKElMfl7RVuhcBHbEmxzhB-1xZjht0PAsuar3ku89ETH48AF2bvs2jJeca9L5dJvJGS1LIkXeeKvCV5w=w192-h192-rw"
+  ],
+  "earth": [
+    "https://play.google.com/store/apps/details?id=com.google.earth&hl=en_US",
+    "https://play-lh.googleusercontent.com/F1XopRE2Iz5J6RS8P4MxD3ERp71TvUxhTjbOLrGIYwkmos0JGTFZ54TQ-8fBJbWtK1XjCL_Md4GU_gpaD985_w=w192-h192-rw"
+  ],
+  "authenticator": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en_US",
+    "https://play-lh.googleusercontent.com/4qyuLCJkVpVfoIeu6b0ld6LkKzPHHby9ZilLbxhUZLK4f64o65oHGW-ZsuVe3LAWDVuIZpkQISmmVvA4-qnofw=w192-h192-rw"
+  ]
+}

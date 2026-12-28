@@ -1,0 +1,30 @@
+#!/bin/sh
+set -eu
+state=/var/mobile/Library/LegacyMD
+case "${1:-status}" in
+  status)
+    if [ -f "$state/DISABLE" ]; then echo 'LegacyMD disabled (kill switch)';
+    else echo 'LegacyMD core enabled'; fi
+    if [ -f "$state/STATUS" ]; then cat "$state/STATUS"; echo; fi
+    for module in QS RS; do
+      if [ -f "$state/$module/STATUS" ]; then echo "$module"; cat "$state/$module/STATUS"; echo; fi
+    done
+    ;;
+  enable|disable)
+    uid=${EUID:-${UID:-}}
+    if [ -z "$uid" ] && command -v id >/dev/null 2>&1; then uid=$(id -u); fi
+    if [ "$uid" != 0 ]; then echo 'Run as root.' >&2; exit 1; fi
+    mkdir -p "$state"
+    chown mobile:mobile "$state"
+    if [ "$1" = enable ]; then
+      rm -f "$state/DISABLE" "$state/STARTING" "$state/QS/DISABLE" "$state/QS/STARTING" "$state/RS/DISABLE" "$state/RS/STARTING"
+    else
+      touch "$state/DISABLE"
+      chown mobile:mobile "$state/DISABLE"
+      rm -f "$state/STARTING"
+    fi
+    echo 'Restarting SpringBoard…'
+    killall SpringBoard
+    ;;
+  *) echo 'Usage: legacymdctl [status|enable|disable]' >&2; exit 2;;
+esac

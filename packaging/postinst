@@ -1,0 +1,10 @@
+#!/bin/sh
+set -e
+state=/var/mobile/Library/LegacyMD
+mkdir -p "$state" "$state/QS" "$state/RS"
+chown mobile:mobile "$state/QS" "$state/RS"
+chown mobile:mobile "$state"
+for name in OPTIONS.plist OPTIONS.lock DISABLE STARTING STATUS; do
+  if [ -f "$state/$name" ]; then chown mobile:mobile "$state/$name"; fi
+done
+exit 0

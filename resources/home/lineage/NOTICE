@@ -1,0 +1,15 @@
+LineageOS adaptive launcher icons, lineage-19.1. Original source copyright and SPDX information are preserved in home/iconpack/source. Icon foreground and background were composited for the native iOS mask. Apache-2.0.
+AudioFX: https://github.com/LineageOS/android_packages_apps_AudioFX/tree/ea9e9c09d5f9d95af3f9c6215ea163c57f214a99/res/drawable
+Camera2: https://github.com/LineageOS/android_packages_apps_Camera2/tree/b98b0079e2764a18dd17a7b157c3fa7d5cc9e375/res/drawable
+Contacts: https://github.com/LineageOS/android_packages_apps_Contacts/tree/c9009f06f281f565e0355cfa265a9533374c8b9a/res/drawable
+DeskClock: https://github.com/LineageOS/android_packages_apps_DeskClock/tree/8175bbee8c650b6eab7940db98c008ab6c0fd907/res/drawable
+Dialer: https://github.com/LineageOS/android_packages_apps_Dialer/tree/f6f8d5765b05ae852068f4ca4f4b9cb1e360bd09/java/com/android/dialer/app/res/drawable
+DocumentsUI: https://github.com/LineageOS/android_packages_apps_DocumentsUI/tree/b70014d3b91df238c915393d496e6a4203270958/res/drawable
+Eleven: https://github.com/LineageOS/android_packages_apps_Eleven/tree/524231634d9ccbe04a94857a59ac87e0047bfc3f/res/drawable
+Etar: https://github.com/LineageOS/android_packages_apps_Etar/tree/f739f16502f4c4e8c67ed068a03cca012809b652/app/src/main/res/drawable
+ExactCalculator: https://github.com/LineageOS/android_packages_apps_ExactCalculator/tree/f7fb3170b1e6e3dbb2d1915254f9730ac70bb3f8/res/drawable
+Gallery2: https://github.com/LineageOS/android_packages_apps_Gallery2/tree/0d59f90f35abda0fe3c9a149b6d3bfc68f9eeb17/res/drawable
+Jelly: https://github.com/LineageOS/android_packages_apps_Jelly/tree/d4a816b2358996e505ca1d6cee2fbacf9166fce7/app/src/main/res/drawable
+Messaging: https://github.com/LineageOS/android_packages_apps_Messaging/tree/55ea62865cfca62f437c8672f6a1c12938f00ca0/res/drawable
+Recorder: https://github.com/LineageOS/android_packages_apps_Recorder/tree/d6d1d44e64cf39b6a7515e56077a504d9f77ff93/app/src/main/res/drawable
+Settings: https://github.com/LineageOS/android_packages_apps_Settings/tree/3794ac65095e46dcb7a7ec6016b3e01aeea9ac30/res/drawable

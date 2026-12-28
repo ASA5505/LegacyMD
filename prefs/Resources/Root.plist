@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Shared Material design system for iOS 8.4.1.</string>
+			<key>label</key>
+			<string>LegacyMD 0.9.9</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>showAppearance</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Material appearance</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>showStatusBar</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Status bar</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>showHome</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Home screen</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>showLock</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Lock screen</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>showRecents</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Recents background</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>showPreview</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Components &amp; modules</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSTitleValueCell</string>
+			<key>get</key>
+			<string>readStatus:</string>
+			<key>label</key>
+			<string>Core status</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>LegacyMD</string>
+</dict>
+</plist>
